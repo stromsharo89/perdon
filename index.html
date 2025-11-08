@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para Milagritos 💞</title>
+<style>
+:root {
+  --accent: #ff6b81;
+  --bg1: #060b1b;
+  --bg2: #0e1a35;
+  --text: #d7e2f2;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2));
+  color: var(--text);
+  overflow: hidden;
+  height: 100vh;
+}
+canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+.scroll-container {
+  position: relative;
+  z-index: 2;
+  overflow-y: auto;
+  height: 100vh;
+  scroll-behavior: smooth;
+}
+.wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 40px rgba(255,107,129,0.1);
+}
+h1 {
+  color: var(--accent);
+  text-align: center;
+  margin-bottom: 10px;
+}
+p {
+  text-align: justify;
+  line-height: 1.7;
+  font-size: 16px;
+}
+.signature {
+  text-align: right;
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 18px;
+}
+.player {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: rgba(255,255,255,0.05);
+  padding: 14px;
+  border-radius: 16px;
+  margin-top: 24px;
+  backdrop-filter: blur(6px);
+}
+.cover {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.track {
+  flex: 1;
+}
+.track .title {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+.track .artist {
+  color: #aab8d4;
+  font-size: 14px;
+  margin-top: 6px;
+}
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.time {
+  font-size: 12px;
+  color: #aab8d4;
+}
+input[type="range"] {
+  flex: 1;
+  -webkit-appearance: none;
+  height: 6px;
+  background: linear-gradient(90deg, #1db954, var(--accent));
+  border-radius: 8px;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+button {
+  background: var(--accent);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+button:hover { transform: scale(1.05); }
+footer {
+  text-align: center;
+  color: #aab8d4;
+  margin-top: 20px;
+  font-size: 13px;
+}
+</style>
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="scroll-container">
+<div class="wrap">
+  <h1>Para ti, Milagritos 💗</h1>
+
+  <section class="letter">
+      <p>Te escribo en la noche porque es cuando el mundo se calma y mi mente se queda solo con lo esencial: tú. Cada recuerdo tuyo viene como una luz suave que atraviesa la oscuridad, y me hace ver con claridad lo que perdí cuando dejé que mi orgullo y mis errores se interpusieran entre nosotros.</p>
+
+      <p>Me pesa el eco de tus silencios, y la imagen de tus ojos tristes es el espejo donde quiero mirarme para no repetir lo que te hizo sufrir. Quiero aprender de cada error, reconocer lo que hice mal y transformarlo en cuidado, ternura y constancia. Porque amarte no es un capítulo pasajero: es mi deseo de construir una vida a tu lado, de construir hogares en pequeños gestos, de ser quien te arrope cuando tengas miedo.</p>
+
+      <p>Recuerdo tus risas como un refugio; tu risa era la promesa de mañanas mejores. Siento nostalgia de los abrazos que nos guardaban del frío del mundo, y me arrepiento de las palabras dichas a la ligera. Hoy te pido perdón con la humildad de quien entiende que el amor exige trabajo, paciencia y el arte de escuchar con el corazón.</p>
+
+      <p>No espero que vuelvas por obligación, sino por deseo. Quiero que vuelvas porque sientes que mi arrepentimiento es real y porque ves que mi amor viene acompañado de cambios. No te pido volver a lo mismo, te propongo empezar de nuevo, con lecciones aprendidas, con promesas que se sostengan en hechos y con más ternura que nunca.</p>
+
+      <p>Si me permites la oportunidad, te prometo que pondré atención a los detalles que te hacen feliz: preparar un café cuando hace frío, acordarme de tus anécdotas, sorprenderte con pequeñas cartas, escuchar tus silencios y leer entre líneas cuando no quieras hablar. Prometo cuidar tu corazón como el tesoro que es, porque entender que tú importas más que mi ego es el mayor aprendizaje que quiero llevar conmigo.</p>
+
+      <p>Milagritos, hay tanto que decir y sin embargo las palabras se quedan cortas. Quiero mostrarte con acciones. Quiero ser la persona que te acompaña, que te respeta, que te impulsa a brillar. Eres la melodía que quiero escuchar cada mañana y la calma que busco al final del día.</p>
+
+      <p>Hoy te dejo no solo esta carta sino una promesa: voy a trabajar para ser mejor. Por ti, por nosotros, por el sueño de una historia que merece ser bonita y verdadera. Si decides volver, seré paciente, ayudaré a sanar y construiré cada día una razón más para que confíes de nuevo en mí.</p>
+
+      <p>Gracias por cada momento que compartimos; por tus enseñanzas, por tu compañía y por todo lo bello que trajiste a mi vida. Quiero escribir nuevas páginas contigo, llenas de honestidad, de ternura, de complicidad y risas. Eres mi milagro y mi hogar.</p>
+
+      <p>Con todo mi amor y arrepentimiento sincero,</p>
+      <div class="signature">Emanuel 💞</div>
+  </section>
+
+  <div class="player">
+    <div class="cover"><img src="1.jpeg" alt="Cover"></div>
+    <div class="track">
+      <div class="title">No puedo vivir sin ti</div>
+      <div class="artist">Nano Morris</div>
+      <div class="progress">
+        <div class="time" id="timeCurrent">0:00</div>
+        <input type="range" id="scrub" value="0" min="0" max="100">
+        <div class="time" id="timeTotal">0:00</div>
+      </div>
+    </div>
+    <button id="playBtn">▶️</button>
+  </div>
+
+  <footer>“Una canción, una carta y todo mi corazón para ti.”</footer>
+</div>
+</div>
+
+<audio id="audio" src="No puedo vivir sin ti - Nano Morris (con letra)..mp3"></audio>
+
+<script>
+// --- CANVAS estrellas + corazones ---
+const c = document.getElementById("bg");
+const ctx = c.getContext("2d");
+let W = c.width = innerWidth;
+let H = c.height = innerHeight;
+window.addEventListener("resize", ()=>{ W = c.width = innerWidth; H = c.height = innerHeight; });
+
+let stars = Array.from({length:200},()=>({
+  x: Math.random()*W, y: Math.random()*H, r: Math.random()*1.5, o: Math.random()
+}));
+let hearts = [];
+
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  const g = ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,W/1.2);
+  g.addColorStop(0,"#0a1330");
+  g.addColorStop(1,"#060b1b");
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  for(let s of stars){
+    ctx.globalAlpha = s.o;
+    ctx.beginPath();
+    ctx.fillStyle = "white";
+    ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+    ctx.fill();
+    s.y += 0.2;
+    if(s.y > H) s.y = 0;
+  }
+  hearts.forEach(h=>{
+    ctx.save();
+    ctx.translate(h.x,h.y);
+    ctx.scale(h.size,h.size);
+    ctx.fillStyle=`rgba(255,100,130,${h.a})`;
+    ctx.beginPath();
+    ctx.moveTo(0,-5);
+    ctx.bezierCurveTo(-10,-25,-40,-5,0,20);
+    ctx.bezierCurveTo(40,-5,10,-25,0,-5);
+    ctx.fill();
+    ctx.restore();
+    h.y -= h.speed;
+    h.a -= 0.006;
+  });
+  hearts = hearts.filter(h=>h.a>0);
+  requestAnimationFrame(draw);
+}
+setInterval(()=>hearts.push({
+  x:Math.random()*W,
+  y:H+10,
+  size:Math.random()*0.8+0.3,
+  a:1,
+  speed:Math.random()*0.8+0.4
+}),250);
+draw();
+
+// --- AUDIO PLAYER ---
+const audio=document.getElementById("audio");
+const playBtn=document.getElementById("playBtn");
+const scrub=document.getElementById("scrub");
+const tC=document.getElementById("timeCurrent");
+const tT=document.getElementById("timeTotal");
+let audioCtx, analyser, dataArray;
+function setupAudio(){
+  if(audioCtx) return;
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  analyser = audioCtx.createAnalyser();
+  analyser.fftSize = 256;
+  const src = audioCtx.createMediaElementSource(audio);
+  src.connect(analyser);
+  analyser.connect(audioCtx.destination);
+}
+playBtn.onclick = async ()=>{
+  if(!audioCtx) setupAudio();
+  if(audioCtx.state === 'suspended') await audioCtx.resume();
+  if(audio.paused){
+    await audio.play().catch(()=>{});
+    playBtn.textContent="⏸️";
+  } else {
+    audio.pause();
+    playBtn.textContent="▶️";
+  }
+};
+audio.addEventListener("loadedmetadata",()=> { if(audio.duration) tT.textContent = format(audio.duration); });
+audio.addEventListener("timeupdate",()=>{
+  if(audio.duration){
+    scrub.value = (audio.currentTime / audio.duration) * 100;
+    tC.textContent = format(audio.currentTime);
+  }
+});
+scrub.addEventListener("input",()=>{ if(audio.duration) audio.currentTime = (scrub.value/100) * audio.duration; });
+function format(s){ if(!s || isNaN(s)) return "0:00"; const m=Math.floor(s/60); const sec=Math.floor(s%60); return m+":"+String(sec).padStart(2,"0"); }
+</script>
+</body>
+</html>
